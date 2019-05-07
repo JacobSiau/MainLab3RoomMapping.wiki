@@ -9,6 +9,5 @@ The Hardware page of this project. This is the home of parts descriptions. Pleas
 * Camera: Xbox 360 Kinect 
 * Power: Tenergy 9.6 V 2000 mAh Lithium-Ion Battery, 14.8 V Lithium-Ion Battery
 ***
-***
 **PC**
 * Custom-built desktop with AMD 6-core CPU and GTX 750 graphics card
